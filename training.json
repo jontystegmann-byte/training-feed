@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T22:44:28Z",
+  "updated": "2026-12-15T22:50:45Z",
   "timezone": "Europe/London",
   "sessions": [
     {
@@ -70,7 +70,7 @@
       "distance_km": null,
       "intensity": "hard",
       "detail": "Squat 4x5, RDL 3x6, Calf 4x8, Pogo 3x10, Pallof 2x10, Dead bug 2x8",
-      "done": false
+      "done": true
     },
     {
       "date": "2026-12-15",
@@ -80,7 +80,7 @@
       "distance_km": null,
       "intensity": "easy",
       "detail": "45 easy",
-      "done": null
+      "done": true
     },
     {
       "date": "2026-12-16",
