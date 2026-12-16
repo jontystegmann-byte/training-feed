@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-15T22:50:45Z",
+  "updated": "2026-12-16T18:00:34Z",
   "timezone": "Europe/London",
   "sessions": [
-    {
-      "date": "2026-12-08",
-      "sport": "run",
-      "title": "Easy run 35min",
-      "duration_min": 35,
-      "distance_km": null,
-      "intensity": "easy",
-      "detail": "35 easy",
-      "done": true
-    },
     {
       "date": "2026-12-09",
       "sport": "rest",
@@ -90,7 +80,7 @@
       "distance_km": null,
       "intensity": "hard",
       "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
-      "done": null
+      "done": true
     },
     {
       "date": "2026-12-17",
@@ -220,6 +210,16 @@
       "distance_km": null,
       "intensity": "hard",
       "detail": "15 wu, 3×4 @ T w/ 2 rec, 9 cd",
+      "done": null
+    },
+    {
+      "date": "2026-12-30",
+      "sport": "strength",
+      "title": "Strength B 43min heavy",
+      "duration_min": 43,
+      "distance_km": null,
+      "intensity": "hard",
+      "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
       "done": null
     }
   ]
