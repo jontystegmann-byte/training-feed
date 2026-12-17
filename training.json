@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-16T18:00:34Z",
+  "updated": "2026-12-17T16:21:14Z",
   "timezone": "Europe/London",
   "sessions": [
-    {
-      "date": "2026-12-09",
-      "sport": "rest",
-      "title": "Rest",
-      "duration_min": null,
-      "distance_km": null,
-      "intensity": null,
-      "detail": "Rest day",
-      "done": true
-    },
     {
       "date": "2026-12-10",
       "sport": "run",
@@ -84,22 +74,22 @@
     },
     {
       "date": "2026-12-17",
-      "sport": "run",
-      "title": "Easy run 45min",
-      "duration_min": 45,
-      "distance_km": null,
-      "intensity": "easy",
-      "detail": "45 easy",
-      "done": null
-    },
-    {
-      "date": "2026-12-18",
       "sport": "rest",
       "title": "Rest",
       "duration_min": null,
       "distance_km": null,
       "intensity": null,
       "detail": "Rest day",
+      "done": null
+    },
+    {
+      "date": "2026-12-18",
+      "sport": "run",
+      "title": "Easy run 45min",
+      "duration_min": 45,
+      "distance_km": null,
+      "intensity": "easy",
+      "detail": "45 easy",
       "done": null
     },
     {
@@ -220,6 +210,16 @@
       "distance_km": null,
       "intensity": "hard",
       "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
+      "done": null
+    },
+    {
+      "date": "2026-12-31",
+      "sport": "run",
+      "title": "Easy run 35min",
+      "duration_min": 35,
+      "distance_km": null,
+      "intensity": "easy",
+      "detail": "35 easy",
       "done": null
     }
   ]
