@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-18T18:47:58Z",
+  "updated": "2026-12-19T13:42:56Z",
   "timezone": "Europe/London",
   "sessions": [
-    {
-      "date": "2026-12-11",
-      "sport": "rest",
-      "title": "Rest",
-      "duration_min": null,
-      "distance_km": null,
-      "intensity": null,
-      "detail": "Rest day",
-      "done": true
-    },
     {
       "date": "2026-12-12",
       "sport": "run",
@@ -90,7 +80,7 @@
       "distance_km": null,
       "intensity": "easy",
       "detail": "35 easy",
-      "done": null
+      "done": true
     },
     {
       "date": "2026-12-20",
@@ -220,6 +210,16 @@
       "distance_km": null,
       "intensity": null,
       "detail": "Rest day",
+      "done": null
+    },
+    {
+      "date": "2027-01-02",
+      "sport": "run",
+      "title": "Easy run 35min",
+      "duration_min": 35,
+      "distance_km": null,
+      "intensity": "easy",
+      "detail": "35 easy",
       "done": null
     }
   ]
