@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:10:08Z",
+  "updated": "2026-12-21T17:14:53Z",
   "timezone": "Europe/London",
   "sessions": [
     {
@@ -95,11 +95,11 @@
     {
       "date": "2026-12-23",
       "sport": "run",
-      "title": "Easy run 45min",
+      "title": "Easy 45min + strides",
       "duration_min": 45,
       "distance_km": null,
       "intensity": "easy",
-      "detail": "45 easy",
+      "detail": "15 wu, 4×15s strides w/ 75s rec, 24 cd",
       "done": null
     },
     {
@@ -135,11 +135,11 @@
     {
       "date": "2026-12-27",
       "sport": "run",
-      "title": "Easy 45min + strides",
+      "title": "Easy run 45min",
       "duration_min": 45,
       "distance_km": null,
       "intensity": "easy",
-      "detail": "15 wu, 4×15s strides w/ 75s rec, 24 cd",
+      "detail": "45 easy",
       "done": null
     },
     {
