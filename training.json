@@ -1,27 +1,7 @@
 {
-  "updated": "2026-12-19T13:42:56Z",
+  "updated": "2026-12-21T17:10:08Z",
   "timezone": "Europe/London",
   "sessions": [
-    {
-      "date": "2026-12-12",
-      "sport": "run",
-      "title": "Easy run 30min",
-      "duration_min": 30,
-      "distance_km": null,
-      "intensity": "easy",
-      "detail": "30 easy",
-      "done": true
-    },
-    {
-      "date": "2026-12-13",
-      "sport": "run",
-      "title": "Easy run 35min",
-      "duration_min": 35,
-      "distance_km": null,
-      "intensity": "easy",
-      "detail": "35 easy",
-      "done": false
-    },
     {
       "date": "2026-12-14",
       "sport": "strength",
@@ -90,20 +70,30 @@
       "distance_km": null,
       "intensity": "moderate",
       "detail": "10 wu, 15 steady, 15 steady",
-      "done": null
+      "done": true
     },
     {
       "date": "2026-12-21",
+      "sport": "run",
+      "title": "Aerobic baseline 40min",
+      "duration_min": 40,
+      "distance_km": null,
+      "intensity": "moderate",
+      "detail": "10 wu, 15 easy, 15 easy",
+      "done": null
+    },
+    {
+      "date": "2026-12-22",
       "sport": "strength",
-      "title": "Strength A 48min heavy",
-      "duration_min": 48,
+      "title": "Easy 35 + Strength A heavy",
+      "duration_min": 83,
       "distance_km": null,
       "intensity": "hard",
       "detail": "Squat 4x5, RDL 3x6, Calf 4x8, Pogo 3x10, Pallof 2x10, Dead bug 2x8",
       "done": null
     },
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "sport": "run",
       "title": "Easy run 45min",
       "duration_min": 45,
@@ -113,23 +103,13 @@
       "done": null
     },
     {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "sport": "strength",
       "title": "Strength B 43min heavy",
       "duration_min": 43,
       "distance_km": null,
       "intensity": "hard",
       "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
-      "done": null
-    },
-    {
-      "date": "2026-12-24",
-      "sport": "run",
-      "title": "Easy 45min + strides",
-      "duration_min": 45,
-      "distance_km": null,
-      "intensity": "easy",
-      "detail": "15 wu, 4×15s strides w/ 75s rec, 24 cd",
       "done": null
     },
     {
@@ -155,11 +135,11 @@
     {
       "date": "2026-12-27",
       "sport": "run",
-      "title": "Easy run 45min",
+      "title": "Easy 45min + strides",
       "duration_min": 45,
       "distance_km": null,
       "intensity": "easy",
-      "detail": "45 easy",
+      "detail": "15 wu, 4×15s strides w/ 75s rec, 24 cd",
       "done": null
     },
     {
@@ -220,6 +200,26 @@
       "distance_km": null,
       "intensity": "easy",
       "detail": "35 easy",
+      "done": null
+    },
+    {
+      "date": "2027-01-03",
+      "sport": "run",
+      "title": "5K benchmark",
+      "duration_min": 55,
+      "distance_km": null,
+      "intensity": "race",
+      "detail": "15 wu, strides, 5K TT, 10 cd",
+      "done": null
+    },
+    {
+      "date": "2027-01-04",
+      "sport": "strength",
+      "title": "Strength A 48min heavy",
+      "duration_min": 48,
+      "distance_km": null,
+      "intensity": "hard",
+      "detail": "Squat 4x5, RDL 3x6, Calf 4x8, Pogo 3x10, Pallof 2x10, Dead bug 2x8",
       "done": null
     }
   ]
