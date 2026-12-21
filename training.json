@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T19:56:40Z",
+  "updated": "2026-12-21T20:07:59Z",
   "timezone": "Europe/London",
   "sessions": [
     {
@@ -70,7 +70,7 @@
       "distance_km": null,
       "intensity": "moderate",
       "detail": "10 wu, 15 steady, 15 steady",
-      "done": true
+      "done": false
     },
     {
       "date": "2026-12-21",
@@ -84,12 +84,12 @@
     },
     {
       "date": "2026-12-22",
-      "sport": "strength",
-      "title": "Easy 35 + Strength A heavy",
-      "duration_min": 83,
+      "sport": "run",
+      "title": "Easy 35min + Strength A",
+      "duration_min": 35,
       "distance_km": null,
-      "intensity": "hard",
-      "detail": "Squat 4x5, RDL 3x6, Calf 4x8, Pogo 3x10, Pallof 2x10, Dead bug 2x8",
+      "intensity": "easy",
+      "detail": "35 easy",
       "done": null
     },
     {
