@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-23T17:20:17Z",
+  "updated": "2026-12-24T10:44:59Z",
   "timezone": "Europe/London",
   "sessions": [
-    {
-      "date": "2026-12-16",
-      "sport": "strength",
-      "title": "Strength B 43min heavy",
-      "duration_min": 43,
-      "distance_km": null,
-      "intensity": "hard",
-      "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
-      "done": true
-    },
     {
       "date": "2026-12-17",
       "sport": "rest",
@@ -80,7 +70,7 @@
       "distance_km": null,
       "intensity": null,
       "detail": "Rest day",
-      "done": null
+      "done": true
     },
     {
       "date": "2026-12-24",
@@ -220,6 +210,16 @@
       "distance_km": null,
       "intensity": "easy",
       "detail": "40 easy",
+      "done": null
+    },
+    {
+      "date": "2027-01-07",
+      "sport": "strength",
+      "title": "Strength B 43min heavy",
+      "duration_min": 43,
+      "distance_km": null,
+      "intensity": "hard",
+      "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
       "done": null
     }
   ]
