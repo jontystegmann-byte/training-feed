@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T10:44:59Z",
+  "updated": "2026-12-24T23:27:11Z",
   "timezone": "Europe/London",
   "sessions": [
     {
@@ -80,7 +80,7 @@
       "distance_km": null,
       "intensity": "easy",
       "detail": "15 wu, 4×15s strides w/ 75s rec, 24 cd",
-      "done": null
+      "done": true
     },
     {
       "date": "2026-12-25",
