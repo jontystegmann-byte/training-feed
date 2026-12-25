@@ -1,17 +1,7 @@
 {
-  "updated": "2026-12-24T23:27:11Z",
+  "updated": "2026-12-25T12:48:25Z",
   "timezone": "Europe/London",
   "sessions": [
-    {
-      "date": "2026-12-17",
-      "sport": "rest",
-      "title": "Rest",
-      "duration_min": null,
-      "distance_km": null,
-      "intensity": null,
-      "detail": "Rest day",
-      "done": true
-    },
     {
       "date": "2026-12-18",
       "sport": "run",
@@ -220,6 +210,16 @@
       "distance_km": null,
       "intensity": "hard",
       "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
+      "done": null
+    },
+    {
+      "date": "2027-01-08",
+      "sport": "rest",
+      "title": "Rest",
+      "duration_min": null,
+      "distance_km": null,
+      "intensity": null,
+      "detail": "Rest day",
       "done": null
     }
   ]
