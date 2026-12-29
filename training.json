@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:35:56Z",
+  "updated": "2026-12-29T13:37:32Z",
   "timezone": "Europe/London",
   "sessions": [
     {
@@ -80,7 +80,7 @@
       "distance_km": null,
       "intensity": "hard",
       "detail": "15 wu, 3×4 @ T w/ 2 rec, 9 cd",
-      "done": null
+      "done": true
     },
     {
       "date": "2026-12-30",
