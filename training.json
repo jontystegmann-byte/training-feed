@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:35:12Z",
+  "updated": "2026-12-29T13:35:56Z",
   "timezone": "Europe/London",
   "sessions": [
     {
@@ -64,13 +64,13 @@
     },
     {
       "date": "2026-12-28",
-      "sport": "run",
-      "title": "Easy run 40min",
-      "duration_min": 40,
+      "sport": "ride",
+      "title": "Easy ride",
+      "duration_min": 60,
       "distance_km": null,
-      "intensity": "easy",
-      "detail": "40 easy",
-      "done": false
+      "intensity": null,
+      "detail": "Easy ride",
+      "done": true
     },
     {
       "date": "2026-12-29",
