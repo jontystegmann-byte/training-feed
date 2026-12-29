@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T13:37:32Z",
+  "updated": "2026-12-29T17:28:40Z",
   "timezone": "Europe/London",
   "sessions": [
     {
@@ -95,41 +95,41 @@
     {
       "date": "2026-12-31",
       "sport": "strength",
-      "title": "Strength B 43min heavy",
-      "duration_min": 43,
+      "title": "Upper body + core 35min",
+      "duration_min": 35,
       "distance_km": null,
-      "intensity": "hard",
-      "detail": "Split squat 3x6, Nordic 3x6, SL calf 3x10, SL hops 3x8, Side plank 2x40s",
+      "intensity": "easy",
+      "detail": "Pallof 2x10, Dead bug 2x8, Side plank 2x30s",
       "done": null
     },
     {
       "date": "2027-01-01",
-      "sport": "rest",
-      "title": "Rest",
-      "duration_min": null,
+      "sport": "run",
+      "title": "Easy 25min + 4x15s strides",
+      "duration_min": 25,
       "distance_km": null,
-      "intensity": null,
-      "detail": "Rest day",
+      "intensity": "easy",
+      "detail": "15 easy, 4×15s strides, 4 easy",
       "done": null
     },
     {
       "date": "2027-01-02",
-      "sport": "run",
-      "title": "Easy 30min + 4x15s strides",
-      "duration_min": 30,
-      "distance_km": null,
-      "intensity": "easy",
-      "detail": "20 easy, 4×15s strides, 4 easy",
-      "done": null
-    },
-    {
-      "date": "2027-01-03",
       "sport": "run",
       "title": "5K benchmark",
       "duration_min": 55,
       "distance_km": null,
       "intensity": "race",
       "detail": "15 wu, strides, 5K TT, 10 cd",
+      "done": null
+    },
+    {
+      "date": "2027-01-03",
+      "sport": "ride",
+      "title": "Easy ride 100km",
+      "duration_min": 240,
+      "distance_km": 100,
+      "intensity": null,
+      "detail": "Easy ride 100km",
       "done": null
     },
     {
